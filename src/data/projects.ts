@@ -92,23 +92,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 'training-labs',
-    name: 'AppSec & DevSecOps Training Labs',
-    tagline: 'Catalog of intentionally vulnerable applications and environments for hands-on AppSec and DevSecOps training.',
-    status: 'released',
-    icon: 'flask',
-    highlights: [
-      'Self-contained labs for SAST, SCA, IaC, secrets, containers, and CI/CD security',
-      'Each lab ships setup steps, a vulnerable target, guided exercises, and expected outcomes',
-      'Runs locally, ready for Security Champions workshops or personal practice',
-    ],
-    stack: ['Docker', 'GitHub Actions', 'Trivy', 'Terraform', 'Python'],
-    links: [
-      { label: 'Repository', url: `${GH}AppSec_DevSecOps-Training-Labs` },
-      { label: 'Docs', url: 'https://lucashgrifoni.github.io/AppSec_DevSecOps-Training-Labs/' },
-    ],
-  },
-  {
     id: 'appsec-rules-pack',
     name: 'AppSec Rules Pack',
     tagline: 'A versioned AppSec rules pack and the validator that keeps it honest.',
@@ -123,23 +106,6 @@ export const projects: Project[] = [
     links: [
       { label: 'Repository', url: `${GH}AppSec-Rules-Pack` },
       { label: 'Docs', url: 'https://lucashgrifoni.github.io/AppSec-Rules-Pack/' },
-    ],
-  },
-  {
-    id: 'ai-agent-security',
-    name: 'AI Agent Security',
-    tagline: 'Reproducible testbed for adversarial regression checks against AI agents and MCP tool boundaries.',
-    status: 'development',
-    icon: 'agent',
-    highlights: [
-      '22 probes across 7 attack categories mapped to the OWASP LLM, MCP, and Agentic Top 10 lists',
-      'Deterministic, rules-only scoring: no LLM decides the result',
-      'Markdown and SARIF 2.1.0 reports plus a fail-closed release gate',
-    ],
-    stack: ['Python', 'MCP', 'SARIF', 'OWASP LLM Top 10'],
-    links: [
-      { label: 'Repository', url: `${GH}AI-Agent-Security` },
-      { label: 'Releases', url: `${GH}AI-Agent-Security/releases` },
     ],
   },
   {
@@ -163,28 +129,34 @@ export const projects: Project[] = [
     id: 'app-suite-modeling',
     name: 'App Suite Modeling',
     tagline: 'Threat modeling as code with one versioned model behind a CLI, a REST API, and a web UI.',
-    status: 'private',
+    status: 'released',
     icon: 'model',
     highlights: [
       'One canonical .otm.yaml model powers every interface',
-      'Multi-methodology analysis: STRIDE, LINDDUN, PASTA, and PLOT4ai',
+      'Multi-methodology analysis, including STRIDE, LINDDUN, PASTA, and PLOT4ai',
       'Threat models versioned and reviewed like code',
     ],
     stack: ['Python', 'FastAPI', 'CLI', 'STRIDE', 'LINDDUN'],
-    links: [{ label: 'Docs', url: 'https://lucashgrifoni.github.io/App-Suite-Modeling/' }],
+    links: [
+      { label: 'Repository', url: `${GH}App-Suite-Modeling` },
+      { label: 'Docs', url: 'https://lucashgrifoni.github.io/App-Suite-Modeling/' },
+    ],
   },
   {
     id: 'ctf-platform',
-    name: 'CTF Platform',
-    tagline: 'Defensive AppSec and DevSecOps CTF with 112+ challenges organized by severity and domain.',
-    status: 'private',
+    name: 'AppSec & DevSecOps CTF Platform',
+    tagline: 'Defensive, local-first CTF with a CLI and a localhost UI. Lab-only, never aimed at real systems.',
+    status: 'released',
     icon: 'flag',
     highlights: [
-      'Challenges cover SAST, SCA, secrets, IaC, container, and CI/CD scenarios',
-      'Structured progression from low to critical severity',
-      'Mirrors findings engineers meet in real codebases and pipelines',
+      '139 playable challenge packages: 138 missions across 10 domains plus one Expert operation',
+      'Each mission ships vulnerable code or configuration with lab tests; the fix has to make them pass',
+      'Local scoring, leaderboard, and dashboard',
     ],
-    stack: ['Docker', 'Python', 'IaC Security', 'Container Security'],
-    links: [],
+    stack: ['TypeScript', 'Node.js', 'CLI', 'Lab-only'],
+    links: [
+      { label: 'Repository', url: `${GH}CTF-Platform-AppSec-DevSecOps` },
+      { label: 'Releases', url: `${GH}CTF-Platform-AppSec-DevSecOps/releases` },
+    ],
   },
 ];
