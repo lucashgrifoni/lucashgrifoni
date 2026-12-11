@@ -35,10 +35,10 @@ Open source tools I build for AppSec and DevSecOps teams. Each card opens the re
 
 <p align="center">
   <a href="https://github.com/lucashgrifoni/OSS-Security-Policy-as-Code-Starter-Kit"><img src="assets/readme/project-oss-policy-kit.svg" alt="OSS Security Policy as Code Starter Kit" width="49%" /></a>
-  <a href="https://github.com/lucashgrifoni/AppSec_DevSecOps-Training-Labs"><img src="assets/readme/project-training-labs.svg" alt="AppSec and DevSecOps Training Labs" width="49%" /></a>
   <a href="https://github.com/lucashgrifoni/Secure-SDLC-Evidence-Collector"><img src="assets/readme/project-evidence-collector.svg" alt="Secure SDLC Evidence Collector" width="49%" /></a>
+  <a href="https://github.com/lucashgrifoni/App-Suite-Modeling"><img src="assets/readme/project-app-suite-modeling.svg" alt="App Suite Modeling" width="49%" /></a>
+  <a href="https://github.com/lucashgrifoni/CTF-Platform-AppSec-DevSecOps"><img src="assets/readme/project-ctf-platform.svg" alt="AppSec and DevSecOps CTF Platform" width="49%" /></a>
   <a href="https://github.com/lucashgrifoni/AppSec-Rules-Pack"><img src="assets/readme/project-rules-pack.svg" alt="AppSec Rules Pack" width="49%" /></a>
-  <a href="https://github.com/lucashgrifoni/AI-Agent-Security"><img src="assets/readme/project-ai-agent-security.svg" alt="AI Agent Security" width="49%" /></a>
   <a href="https://github.com/lucashgrifoni/Secrets-Hygiene-Kit"><img src="assets/readme/project-secrets-hygiene-kit.svg" alt="Secrets Hygiene Kit" width="49%" /></a>
   <a href="https://github.com/lucashgrifoni/GitHub-Org-Security-Dashboard"><img src="assets/readme/project-org-security-dashboard.svg" alt="GitHub Org Security Dashboard" width="49%" /></a>
   <a href="https://github.com/lucashgrifoni?tab=repositories"><img src="assets/readme/project-all-repositories.svg" alt="All repositories" width="49%" /></a>
