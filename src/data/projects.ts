@@ -109,23 +109,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 'github-org-security-dashboard',
-    name: 'GitHub Org Security Dashboard',
-    tagline: 'CLI that consolidates security controls per GitHub repository into a posture report.',
-    status: 'development',
-    icon: 'chart',
-    highlights: [
-      'Offline by default; opt-in live collection reads only repositories visible to the token',
-      'Per-control coverage and a deterministic risk rating for each repository',
-      'Markdown or JSON output, plus a comparison between two snapshots',
-    ],
-    stack: ['Python', 'Typer', 'GitHub API'],
-    links: [
-      { label: 'Repository', url: `${GH}GitHub-Org-Security-Dashboard` },
-      { label: 'Releases', url: `${GH}GitHub-Org-Security-Dashboard/releases` },
-    ],
-  },
-  {
     id: 'app-suite-modeling',
     name: 'App Suite Modeling',
     tagline: 'Threat modeling as code with one versioned model behind a CLI, a REST API, and a web UI.',

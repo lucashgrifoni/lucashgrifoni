@@ -40,7 +40,6 @@ Open source tools I build for AppSec and DevSecOps teams. Each card opens the re
   <a href="https://github.com/lucashgrifoni/CTF-Platform-AppSec-DevSecOps"><img src="assets/readme/project-ctf-platform.svg" alt="AppSec and DevSecOps CTF Platform" width="49%" /></a>
   <a href="https://github.com/lucashgrifoni/AppSec-Rules-Pack"><img src="assets/readme/project-rules-pack.svg" alt="AppSec Rules Pack" width="49%" /></a>
   <a href="https://github.com/lucashgrifoni/Secrets-Hygiene-Kit"><img src="assets/readme/project-secrets-hygiene-kit.svg" alt="Secrets Hygiene Kit" width="49%" /></a>
-  <a href="https://github.com/lucashgrifoni/GitHub-Org-Security-Dashboard"><img src="assets/readme/project-org-security-dashboard.svg" alt="GitHub Org Security Dashboard" width="49%" /></a>
   <a href="https://github.com/lucashgrifoni?tab=repositories"><img src="assets/readme/project-all-repositories.svg" alt="All repositories" width="49%" /></a>
 </p>
 
